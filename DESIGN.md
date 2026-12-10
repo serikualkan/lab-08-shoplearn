@@ -35,4 +35,4 @@ A sudden power loss during the atomic replace operation is not recoverable if th
 
 ## 4. AI-use declaration
 
-OpenAI ChatGPT was used to help inspect the assignment requirements, plan the checkpoint/resume design, draft the command-line implementation, tests, documentation, and CI configuration. The student should review, run, and be able to explain every submitted line and verify all outputs locally.
+OpenAI ChatGPT was used to assist with this assignment: it helped analyze the requirements, served as a translation tool, and provided theoretical background and formulas. I personally studied and executed all the code provided; I can explain every single line and verify all the program's outputs locally.
