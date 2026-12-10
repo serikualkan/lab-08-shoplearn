@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools==75.8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shoplearn"
+version = "1.0.0"
+description = "A resumable tabular Q-learning shop simulation for Lab 08"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.2.6"]
+
+[tool.setuptools]
+packages = ["shoplearn"]
+py-modules = ["lab08_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
